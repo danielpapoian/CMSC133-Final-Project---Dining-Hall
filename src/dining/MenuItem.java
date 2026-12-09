@@ -4,7 +4,6 @@ public class MenuItem implements PrepTime {
 	private String name;
 	private int prepTime;
 	public MenuItem(String name, int prepTime) {
-		//for debugging: i had 'this.' on the right side instead of the left side at first
 		this.name = name;
 		this.prepTime = prepTime;
 	}
