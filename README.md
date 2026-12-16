@@ -94,6 +94,7 @@ Debugging in main.java and loadmenu method in ordersystem: .trim(): something I 
 nextLine() right after nextInt() keeps the space before the item name, so "Orange Chicken" was actually stored as " Orange Chicken", so the user can't get it right. This same problem later happened in main, and that time I knew exactly what was missing.
 To diagnose what was wrong when I was trying to fix this problem in loadmenu, I put a print statement to print itemName under the nextLine for itemName, and I saw that items printed with a space where the first character should've been. Then, I knew it was that one 
 example we went over in one of the first weeks, and after a little research I put .trim() to solve the problem, and it fixed the issue.
+
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 (USE OF AI):
