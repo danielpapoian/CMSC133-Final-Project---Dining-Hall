@@ -5,6 +5,11 @@ The program reads the menus from a text file, asks the student which dining hall
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
+(EXPLANATION VIDEO LINK): Unlisted YouTube Video: https://youtu.be/92xGVYXeQVg
+I didn't include a demonstration of running the program, but it's really simple, you just run main and follow the prompts - Enter your name, enter a dining hall, choose the food you want, and enter "Done"
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 HOW TO RUN:
 
 Import the project into Eclipse.
@@ -57,7 +62,7 @@ from what we used in previous projects and requires different implementation, so
 This was a serious challenge, I used the docs for Junit5: https://docs.junit.org/5.2.0/user-guide/ to try to convert as much myself as possible, but some things, specifically the imports, were made with help from generative AI.
 From all of the classes I made, everything was very straightforward, all of the methods were pretty simple to think about and write, except for the loadmenu in OrderSystem. For this method, I knew we went over something like this,
 so this took a lot of searching, but I found in ArrayListFileCode.zip, that ReadingFriendsInfo.java implemented something similar to this, and I used the same try/catch technique for my loading method, and a while loop to go through each item 
-This was the most complicated method in this project, but going through class examples and lecture code made it achievable.
+This was the most complicated method in this project, but going through class examples and lecture code made it achievable. Thankfully, I have a solid amount of GitHub experience, so that part was very straightforward.
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
